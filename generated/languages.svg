@@ -129,7 +129,7 @@
 
           <div>
             <span class="progress">
-              <span style="background-color: #ff5a03;width: 26.630%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 18.903%;" class="progress-item"></span><span style="background-color: #b07219;width: 14.264%;" class="progress-item"></span><span style="background-color: #3178c6;width: 11.943%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 11.623%;" class="progress-item"></span><span style="background-color: #7355dd;width: 5.420%;" class="progress-item"></span><span style="background-color: #dea584;width: 5.358%;" class="progress-item"></span><span style="background-color: #000080;width: 1.865%;" class="progress-item"></span><span style="background-color: #663399;width: 1.695%;" class="progress-item"></span><span style="background-color: #3572A5;width: 1.122%;" class="progress-item"></span><span style="background-color: #012456;width: 1.065%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.058%;" class="progress-item"></span><span style="background-color: #555555;width: 0.046%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.005%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.003%;" class="progress-item"></span>
+              <span style="background-color: #ff5a03;width: 26.629%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 18.907%;" class="progress-item"></span><span style="background-color: #b07219;width: 14.264%;" class="progress-item"></span><span style="background-color: #3178c6;width: 11.942%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 11.622%;" class="progress-item"></span><span style="background-color: #7355dd;width: 5.420%;" class="progress-item"></span><span style="background-color: #dea584;width: 5.358%;" class="progress-item"></span><span style="background-color: #000080;width: 1.865%;" class="progress-item"></span><span style="background-color: #663399;width: 1.695%;" class="progress-item"></span><span style="background-color: #3572A5;width: 1.122%;" class="progress-item"></span><span style="background-color: #012456;width: 1.065%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.058%;" class="progress-item"></span><span style="background-color: #555555;width: 0.046%;" class="progress-item"></span><span style="background-color: #C1F12E;width: 0.005%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.003%;" class="progress-item"></span>
             </span>
           </div>
 
@@ -149,7 +149,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">JavaScript</span>
-<span class="percent">18.90%</span>
+<span class="percent">18.91%</span>
 </li>
 
 
